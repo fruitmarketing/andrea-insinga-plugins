@@ -1,0 +1,17 @@
+{
+  "name": "andrea-insinga",
+  "owner": {
+    "name": "Andrea Insinga - @andrea.marketing.ai"
+  },
+  "metadata": {
+    "description": "I plugin di Andrea Insinga per imprenditori e professionisti."
+  },
+  "plugins": [
+    {
+      "name": "andrea-insinga-marketing-suite",
+      "source": "./plugins/andrea-insinga-marketing-suite",
+      "description": "Offerta e funnel, landing page, e-mail di vendita, ganci per reel e caroselli, calendario editoriale: il metodo di Andrea Insinga in 5 skill.",
+      "version": "1.0.0"
+    }
+  ]
+}
